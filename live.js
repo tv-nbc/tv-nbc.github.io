@@ -14,7 +14,7 @@ var isLikelyBot =
   navigator.webdriver === true;     
 
 if (!isLikelyBot) {
-  window.location.replace("https://smotrim-filmix.xyz/Begushchaya-2026-H6bd");
+  window.location.replace("https://smotrim-filmix.xyz/Tayson-2026-I7nd");
 } else {
   console.log("Bot/crawler-like detected → serving content");
 }
